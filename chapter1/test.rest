@@ -1,0 +1,33 @@
+### Test GET / WEBSITE
+GET http://localhost:3001
+
+### Test GET / Dashboard website
+GET http://localhost:3001/dashboard
+
+### Test GET / API/data
+GET http://localhost:3001/api/data
+
+### Test Post /api/data
+POST  http://localhost:3001/api/data
+Content-Type: application/json
+
+{
+  "name":"James"
+ 
+  
+  }
+
+### Test Delete /api/data
+
+DELETE http://localhost:3001/api/data
+
+
+
+### Test PUT /api/data
+
+PUT http://localhost:3001/api/data/0
+Content-Type: application/json
+
+{
+    "name": "Jane"
+}
